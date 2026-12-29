@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Enquiry Form — Before (Broken Validation)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="panel">
+    <h1>Request a Website Quote</h1>
+    <p class="lead">Dublin web design &amp; WordPress support enquiries.</p>
+    <form id="contact-form">
+      <div class="field">
+        <label for="full-name">Full Name</label>
+        <input id="full-name" name="name" type="text" placeholder="Ciara Byrne">
+      </div>
+      <div class="field">
+        <label for="email-address">Email Address</label>
+        <input id="email-address" name="email" type="text" placeholder="ciara@example.ie">
+      </div>
+      <div class="field">
+        <label for="project-notes">Project Details</label>
+        <textarea id="project-notes" name="message" rows="4" placeholder="Tell us about your WordPress or front-end issue..."></textarea>
+      </div>
+      <button type="submit" id="submit-btn">Send Enquiry</button>
+    </form>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
