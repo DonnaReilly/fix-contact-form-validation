@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Form Submission & Accessible Validation Fix — Before &amp; After Demo</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0f172a; color: #f8fafc; min-height: 100vh; padding: 32px 20px; }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    header { margin-bottom: 28px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; border-bottom: 1px solid #334155; padding-bottom: 20px; }
+    h1 { font-size: 1.75rem; font-weight: 700; color: #fff; }
+    .sub { color: #94a3b8; margin-top: 6px; font-size: 1rem; }
+    .author { font-size: 0.9rem; color: #cbd5e1; }
+    .author a { color: #38bdf8; text-decoration: none; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-bottom: 28px; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 14px; }
+    .badge { display: inline-block; width: fit-content; padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+    .badge-before { background: rgba(239, 68, 68, 0.18); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.4); }
+    .badge-after { background: rgba(34, 197, 94, 0.18); color: #86efac; border: 1px solid rgba(34, 197, 94, 0.4); }
+    .card p { color: #cbd5e1; line-height: 1.6; font-size: 0.96rem; flex: 1; }
+    .btn { display: inline-block; text-align: center; padding: 11px 18px; border-radius: 8px; font-weight: 600; text-decoration: none; font-size: 0.95rem; }
+    .btn-before { background: #334155; color: #f8fafc; }
+    .btn-before:hover { background: #475569; }
+    .btn-after { background: #0ea5e9; color: #082f49; }
+    .btn-after:hover { background: #38bdf8; }
+    .preview { background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 16px; }
+    .preview h2 { font-size: 1rem; color: #cbd5e1; margin-bottom: 12px; }
+    .preview img { width: 100%; height: auto; border-radius: 8px; display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Contact Form Submission & Accessible Validation Fix</h1>
+        <p class="sub">Repaired a silently failing contact form and added real-time accessible validation with ARIA live feedback.</p>
+      </div>
+      <div class="author">Personal bug-fix project by <a href="https://donnareilly.site" target="_blank" rel="noopener">Donna Reilly</a> (Dublin, Ireland)</div>
+    </header>
+    <div class="grid">
+      <div class="card">
+        <span class="badge badge-before">Before — Broken</span>
+        <p>Wrong DOM selector throws TypeError on load, missing preventDefault() reloads the page, and invalid fields give zero feedback.</p>
+        <a class="btn btn-before" href="before/index.html">Open Buggy Version</a>
+      </div>
+      <div class="card">
+        <span class="badge badge-after">After — Fixed</span>
+        <p>Proper submit handler, per-field validation, aria-invalid + aria-describedby error messages, focus management, and double-submit protection.</p>
+        <a class="btn btn-after" href="after/index.html">Open Fixed Version</a>
+      </div>
+    </div>
+    <div class="preview">
+      <h2>Before &amp; After Comparison</h2>
+      <img src="screenshots/comparison.png" alt="Before and after comparison screenshot">
+    </div>
+  </div>
+</body>
+</html>
